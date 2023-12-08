@@ -1,8 +1,12 @@
 Сәлем менің атым Ерасыл менің жеке сайтыма қош келдің!
-![](blob:https://web.whatsapp.com/494108f4-a92c-49e3-b9d6-145e5e5076b6)
+
+![](https://media-hel3-1.cdn.whatsapp.net/v/t61.24694-24/400741283_1119901839381927_82511447667792536_n.jpg?ccb=11-4&oh=01_AdQZiSmQA3HmrAJzKYGlVt747HE1bAfGkHXkvtMaYrGQKQ&oe=6580658F&_nc_sid=e6ed6c&_nc_cat=110) 
+
 Шамалы өзім жайлы мен Қызылорла облысы Қармақшы ауданы Жосалы кентінен боламын. Мен номері 27 орта мектенбін бітірдім. ҰБТ-жақсы нәтижемен бітіріп қазір Алматы қаласында Абай атындағы ҚазҰПУ-нің студентімін мамандығым Физика және Информатика пәнінің мүғалімі.Таекванда спортынан жасыл белбеу сәне спорт шеберіне үміткер атағын алдым.Хоббиым кітап оқы және теннис ойнау.
-Менің интернет желілерім
-[инстаграмм](https://www.instagram.com/p/CuB5smirz7B/?igshid=MzRlODBiNWFlZA==)
+
+Менің интернет желім:
+ [инстаграмм](https://www.instagram.com/p/CuB5smirz7B/?igshid=MzRlODBiNWFlZA==)
 
 Менің сыныбым
-![](blob:https://web.whatsapp.com/57caff76-280a-476c-8a39-15feb65c72d1)
+
+![](https://media-hel3-1.cdn.whatsapp.net/v/t61.24694-24/404723390_1425383554740647_4440437997378877064_n.jpg?ccb=11-4&oh=01_AdSoqPfbPSEjbdKzi4sJ1Ka1SZB_e9bu7vPUXasGOIUSCA&oe=65806929&_nc_sid=e6ed6c&_nc_cat=106)
